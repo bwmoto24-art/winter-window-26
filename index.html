@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Merry Christmas from the Williams Family · 2026</title>
+<meta name="description" content="A quiet snowy night, a little Santa magic, and a year of Williams family news.">
+<meta name="theme-color" content="#0b1226">
+<meta name="robots" content="noindex, nofollow">
+<!-- Link-preview tags. og:image URL is rewritten to the real hosted URL by tools/set-base-url.py -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Merry Christmas from the Williams Family 🎄">
+<meta property="og:description" content="Look out our cabin window on a snowy night, then read our 2026 family update.">
+<meta property="og:image" content="https://bwmoto24-art.github.io/winter-window-26/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Merry Christmas from the Williams Family 🎄">
+<meta name="twitter:image" content="https://bwmoto24-art.github.io/winter-window-26/og-image.jpg">
+<style>
+:root{--night:#0b1226;--paper:#fbf5e6;--ink:#3a2a1c;--gold:#f2c46d;--cream:#f3ead9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--cream);font-family:Georgia,"Iowan Old Style","Times New Roman",serif;line-height:1.6}
+.wrap{max-width:560px;margin:0 auto}
+
+/* ---------- hero ---------- */
+.hero{position:relative;width:100%;max-width:560px;margin:0 auto;aspect-ratio:400/520;overflow:hidden;background:#07101f}
+.hero svg,.hero canvas{position:absolute;display:block}
+#scene,#frame{inset:0;width:100%;height:100%}
+#snow{left:7.5%;top:5.77%;width:85%;height:78.85%}
+.twinkle{animation:tw 4s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+.halo{animation:halo 12s ease-in-out infinite;transform-origin:270px 110px}
+@keyframes halo{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
+.glow{animation:flick 5.3s ease-in-out infinite}
+@keyframes flick{0%,100%{opacity:.9}18%{opacity:.78}35%{opacity:1}52%{opacity:.84}70%{opacity:.97}86%{opacity:.8}}
+.flame{transform-origin:200px 468px;animation:fl 2.6s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:scale(1,1) skewX(0)}30%{transform:scale(.94,1.07) skewX(2deg)}60%{transform:scale(1.04,.95) skewX(-2deg)}}
+.smoke circle{opacity:0;animation:smoke 9s ease-out infinite}
+@keyframes smoke{0%{opacity:0;transform:translate(0,0) scale(.6)}15%{opacity:.35}100%{opacity:0;transform:translate(14px,-46px) scale(2.2)}}
+#santa{filter:drop-shadow(0 0 1.6px rgba(170,200,255,.7));animation:fly 90s linear infinite;transform:translate(-280px,128px)}
+@keyframes fly{
+ 0%{transform:translate(-300px,126px)}
+ 14%{transform:translate(-40px,108px)}
+ 28%{transform:translate(40px,98px)}
+ 42%{transform:translate(140px,88px)}
+ 58%{transform:translate(420px,70px)}
+ 64%,100%{transform:translate(520px,58px)}}
+#santa .bob{animation:bob 4.8s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(-1px)}50%{transform:translateY(1px)}}
+.nose{animation:nose 2.2s ease-in-out infinite}
+@keyframes nose{0%,100%{opacity:.8}50%{opacity:1}}
+
+/* ---------- title ---------- */
+.title{text-align:center;padding:26px 22px 8px}
+.title .kicker{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;color:var(--gold);margin:0 0 6px}
+.title h1{font-family:"Snell Roundhand","Brush Script MT","Segoe Script","Apple Chancery",cursive;font-weight:400;font-size:clamp(2.6rem,12vw,3.8rem);line-height:1.05;margin:0;color:#fff;text-shadow:0 0 22px rgba(242,196,109,.35)}
+.title .sub{margin:8px 0 0;font-style:italic;color:#c9d2ea}
+.greet{text-align:center;padding:10px 26px 26px;font-size:1.08rem;color:#e6dcc8}
+.divider{display:block;margin:0 auto 6px;color:var(--gold);text-align:center;letter-spacing:.6em;font-size:.8rem}
+
+/* ---------- letter ---------- */
+.letter{margin:6px 14px 0;background:var(--paper);color:var(--ink);border-radius:6px;padding:30px 24px 34px;box-shadow:0 12px 40px rgba(0,0,0,.45);position:relative}
+.letter:before{content:"";position:absolute;inset:7px;border:1px solid rgba(138,98,52,.28);border-radius:3px;pointer-events:none}
+.letter h2{font-family:"Snell Roundhand","Brush Script MT","Segoe Script","Apple Chancery",cursive;font-weight:400;font-size:2rem;text-align:center;margin:0 0 14px;color:#7a1f1f}
+.letter p{margin:0 0 1em;font-size:1.02rem;hyphens:auto}
+.letter .sig{margin-top:1.4em;font-style:italic}
+.letter .sig strong{font-style:normal;font-family:"Snell Roundhand","Brush Script MT","Segoe Script",cursive;font-weight:400;font-size:1.5rem;color:#7a1f1f}
+
+/* ---------- gallery ---------- */
+.gallery{padding:44px 14px 10px}
+.gallery h2{font-family:"Snell Roundhand","Brush Script MT","Segoe Script","Apple Chancery",cursive;font-weight:400;font-size:2.1rem;text-align:center;margin:0 0 4px;color:#fff}
+.gallery .cap{text-align:center;color:#aab4d0;font-style:italic;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px}
+.shot{margin:0;background:#f6efe0;padding:7px 7px 10px;border-radius:3px;box-shadow:0 8px 22px rgba(0,0,0,.5);color:#3a2a1c}
+.shot:nth-child(odd){transform:rotate(-1.2deg)}.shot:nth-child(even){transform:rotate(1.1deg)}
+.shot.wide{grid-column:1/-1;transform:rotate(-0.4deg)}
+.shot.lone{grid-column:1/-1;width:52%;justify-self:center;transform:rotate(-1deg)}
+.shot .ph{background:#e8dfcb;overflow:hidden;position:relative}
+.shot.empty .ph{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;border:2px dashed #b39b72;background:repeating-linear-gradient(45deg,#ece3cf,#ece3cf 10px,#e5dbc4 10px,#e5dbc4 20px)}
+.shot.wide.empty .ph{aspect-ratio:2/1}
+.shot img{width:100%;height:auto;display:block}
+.shot .ph span{font:600 .72rem/1.35 system-ui,sans-serif;text-align:center;color:#7a6445;padding:8px;letter-spacing:.04em}
+.shot figcaption{font-size:.82rem;text-align:center;padding-top:7px;line-height:1.3}
+footer{text-align:center;padding:42px 20px calc(48px + env(safe-area-inset-bottom));color:#aab4d0}
+footer .big{font-family:"Snell Roundhand","Brush Script MT","Segoe Script",cursive;font-size:1.9rem;color:var(--gold);margin:0 0 4px}
+footer p{margin:.2em 0;font-size:.95rem}
+
+/* ---------- reduced motion: calm, still scene ---------- */
+@media (prefers-reduced-motion:reduce){
+ .twinkle,.halo,.glow,.flame,.smoke circle,#santa,#santa .bob,.nose{animation:none!important}
+ .smoke{display:none}
+ #santa{transform:translate(36px,96px)}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<section class="hero" id="hero" aria-label="Animated winter night view through a cabin window with Santa's sleigh crossing the moonlit sky">
+<svg id="scene" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+ <defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050a1c"/><stop offset=".45" stop-color="#112447"/><stop offset=".75" stop-color="#27447a"/><stop offset="1" stop-color="#3b5c93"/></linearGradient>
+  <radialGradient id="moonhalo"><stop offset="0" stop-color="#cfe0ff" stop-opacity=".55"/><stop offset=".35" stop-color="#8fb0ee" stop-opacity=".22"/><stop offset="1" stop-color="#6d8fd6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="moonface" cx=".4" cy=".35"><stop offset="0" stop-color="#fffdf2"/><stop offset="1" stop-color="#dfe6f5"/></radialGradient>
+  <linearGradient id="farhill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb6dc"/><stop offset="1" stop-color="#5f7cae"/></linearGradient>
+  <linearGradient id="midhill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdcf2"/><stop offset="1" stop-color="#7f9bc8"/></linearGradient>
+  <linearGradient id="fore" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f0fc"/><stop offset="1" stop-color="#a9bde0"/></linearGradient>
+  <radialGradient id="cabinglow"><stop offset="0" stop-color="#ffc766" stop-opacity=".9"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+  <symbol id="pine" viewBox="0 0 40 80" overflow="visible">
+   <path d="M20 0 L33 24 L26 24 L38 46 L29 46 L42 72 L-2 72 L11 46 L2 46 L14 24 L7 24 Z" fill="#0c1d2e"/>
+   <path d="M20 0 L26 11 L20 9 L14 11 Z M14 24 L20 20 L26 24 L20 22 Z M11 46 L20 41 L29 46 L20 44 Z" fill="#dce8fa" opacity=".85"/>
+   <rect x="18" y="72" width="4" height="8" fill="#0a1522"/>
+  </symbol>
+  <symbol id="reindeer" viewBox="0 0 52 40" overflow="visible">
+   <g fill="#070b17" stroke="#070b17" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="20" cy="20" rx="13" ry="6.2" stroke="none"/>
+    <path d="M30 18 Q38 16 43 12" fill="none" stroke-width="3.4"/>
+    <ellipse cx="45.5" cy="10.4" rx="5.4" ry="3.3" transform="rotate(16 45.5 10.4)" stroke="none"/>
+    <path d="M42 7.2 L40 2.2 L44.2 6.6Z" stroke="none"/>
+    <path d="M43.2 6 L41 -5.5 M41.6 -1 L37.2 -4 M46.2 5.4 L48.8 -6.5 M47.6 -1.4 L52.2 -4.2" fill="none" stroke-width="1.35"/>
+    <path d="M28 25 L37 32 L39.5 35.5 M24.5 26 L33 33.5 L34.2 37.2 M13 25 L4 32 L1.8 36 M16.5 26 L8 33.5 L5.8 37" fill="none" stroke-width="2"/>
+    <path d="M7.5 17.5 L2 14.2" fill="none" stroke-width="2"/>
+   </g>
+  </symbol>
+ </defs>
+
+ <rect width="400" height="520" fill="url(#sky)"/>
+ <g id="stars"></g>
+ <!-- moon -->
+ <circle class="halo" cx="270" cy="110" r="105" fill="url(#moonhalo)"/>
+ <circle cx="270" cy="110" r="25" fill="url(#moonface)"/>
+ <g fill="#c9d3ea" opacity=".55"><circle cx="262" cy="104" r="5"/><circle cx="277" cy="118" r="4"/><circle cx="272" cy="98" r="2.4"/></g>
+
+ <!-- Santa and team: nine reindeer (four pairs + Rudolph) and a profile Santa -->
+ <g id="santa"><g class="bob">
+  <g transform="scale(.82)">
+   <!-- reins from Santa's hand to Rudolph -->
+   <path d="M92 8 C130 2, 200 2, 318 11" stroke="#070b17" stroke-width=".9" fill="none"/>
+   <path d="M92 8 C125 10, 190 16, 250 22" stroke="#070b17" stroke-width=".7" fill="none" opacity=".9"/>
+   <!-- four pairs, lower slightly behind, upper slightly ahead -->
+   <use href="#reindeer" x="108" y="10" width="40" height="31"/>
+   <use href="#reindeer" x="122" y="-2" width="40" height="31"/>
+   <use href="#reindeer" x="154" y="10" width="40" height="31"/>
+   <use href="#reindeer" x="168" y="-2" width="40" height="31"/>
+   <use href="#reindeer" x="200" y="10" width="40" height="31"/>
+   <use href="#reindeer" x="214" y="-2" width="40" height="31"/>
+   <use href="#reindeer" x="246" y="10" width="40" height="31"/>
+   <use href="#reindeer" x="260" y="-2" width="40" height="31"/>
+   <!-- Rudolph leads -->
+   <use href="#reindeer" x="294" y="2" width="42" height="32"/>
+   <circle class="nose" cx="332.5" cy="10.5" r="2.1" fill="#ff3b2f"/>
+   <circle cx="332.5" cy="10.5" r="5.8" fill="#ff3b2f" opacity=".28"/>
+   <circle cx="332.5" cy="10.5" r="9" fill="#ff3b2f" opacity=".1"/>
+   <!-- sleigh + Santa, side profile facing right -->
+   <g fill="#070b17" stroke="#070b17" stroke-linecap="round" stroke-linejoin="round">
+    <!-- toy sack in the back of the sleigh, tied at the top -->
+    <ellipse cx="16" cy="8" rx="14" ry="11.5" stroke="none"/>
+    <path d="M11 -2 L16 -11 L21 -2" fill="#070b17" stroke-width="1.5"/>
+    <circle cx="16" cy="-12.5" r="2.6" stroke="none"/>
+    <!-- sleigh body, curved prow -->
+    <path d="M3 17 C3 9 14 6.5 24 6.5 L80 6.5 C97 6.5 108 11 110 18 L110 23 C94 29 18 29 5 23 Z" stroke="none"/>
+    <path d="M-2 33 L94 33 C109 33 118 26 118 17" fill="none" stroke-width="2.2"/>
+    <path d="M22 24 L22 33 M52 24 L52 33 M82 24 L82 33" fill="none" stroke-width="1.7"/>
+    <!-- Santa: round belly -->
+    <ellipse cx="58" cy="11" rx="15.5" ry="12.5" stroke="none"/>
+    <!-- head in profile, with a nose -->
+    <circle cx="70" cy="-4.2" r="6.4" stroke="none"/>
+    <ellipse cx="77.2" cy="-3.2" rx="3.1" ry="2.1" transform="rotate(18 77.2 -3.2)" stroke="none"/>
+    <!-- full beard flowing forward and down over the coat -->
+    <path d="M65 0 Q63 10 66 17 Q74 20 84 12 Q88 4 80 -1 Q76 8 70 8 Q68 4 65 0Z" stroke="none"/>
+    <!-- hat trailing back, with a clear pom-pom -->
+    <path d="M64 -8 L73 -7 Q76 -9 74 -11 Q68 -24 50 -22 Q45 -16 50 -11 Q58 -12 64 -8Z" stroke="none"/>
+    <circle cx="47.5" cy="-20.5" r="3.4" stroke="none"/>
+    <!-- arm holding the reins -->
+    <path d="M64 5 Q80 0 95 7" fill="none" stroke-width="2.8"/>
+    <ellipse cx="97" cy="7.2" rx="3.4" ry="2.5" stroke="none"/>
+   </g>
+  </g>
+ </g></g>
+
+ <!-- far hills -->
+ <path d="M0 300 Q50 270 110 292 T230 285 T330 296 T400 280 L400 520 L0 520Z" fill="url(#farhill)"/>
+ <g fill="#0c1d2e" opacity=".9">
+  <use href="#pine" x="12" y="262" width="14" height="28"/><use href="#pine" x="30" y="268" width="12" height="24"/>
+  <use href="#pine" x="318" y="268" width="13" height="26"/><use href="#pine" x="336" y="262" width="15" height="30"/><use href="#pine" x="356" y="270" width="12" height="24"/>
+ </g>
+ <!-- cabin on the hill -->
+ <g transform="translate(112,284)">
+  <circle cx="22" cy="14" r="24" fill="url(#cabinglow)" class="glow"/>
+  <rect x="2" y="12" width="40" height="22" fill="#1a1411"/>
+  <path d="M-3 13 L22 -2 L47 13 Z" fill="#0f0b0a"/>
+  <path d="M-3 13 L22 -2 L47 13 L44 13 L22 1 L0 13Z" fill="#e8f0fc"/>
+  <rect x="31" y="-4" width="5" height="10" fill="#1a1411"/>
+  <rect x="9" y="19" width="9" height="8" fill="#ffc15a" class="glow"/>
+  <rect x="26" y="19" width="9" height="8" fill="#ffb347" class="glow" style="animation-delay:-2s"/>
+  <g class="smoke" fill="#cfd9ee"><circle cx="34" cy="-7" r="3"/><circle cx="34" cy="-7" r="3" style="animation-delay:-3s"/><circle cx="34" cy="-7" r="3" style="animation-delay:-6s"/></g>
+ </g>
+ <!-- mid hill -->
+ <path d="M0 345 Q70 312 150 336 T290 328 T400 340 L400 520 L0 520Z" fill="url(#midhill)"/>
+ <g>
+  <use href="#pine" x="206" y="296" width="26" height="52"/><use href="#pine" x="236" y="306" width="20" height="40"/>
+  <use href="#pine" x="262" y="300" width="28" height="56"/><use href="#pine" x="300" y="310" width="22" height="44"/>
+  <use href="#pine" x="352" y="296" width="30" height="60"/>
+  <use href="#pine" x="40" y="312" width="24" height="48"/><use href="#pine" x="66" y="320" width="18" height="36"/>
+ </g>
+ <!-- foreground drift -->
+ <path d="M0 395 Q90 372 190 392 T400 384 L400 520 L0 520Z" fill="url(#fore)"/>
+ <use href="#pine" x="-6" y="318" width="52" height="104"/>
+ <use href="#pine" x="338" y="330" width="60" height="120"/>
+ <g fill="#fff" opacity=".7"><ellipse cx="90" cy="410" rx="30" ry="2"/><ellipse cx="260" cy="418" rx="40" ry="2.2"/><ellipse cx="330" cy="402" rx="26" ry="1.8"/></g>
+</svg>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<svg id="frame" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+ <defs>
+  <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b4527"/><stop offset=".5" stop-color="#4f3019"/><stop offset="1" stop-color="#3a2210"/></linearGradient>
+  <linearGradient id="woodh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a2210"/><stop offset=".5" stop-color="#6b4527"/><stop offset="1" stop-color="#3a2210"/></linearGradient>
+  <pattern id="logs" width="400" height="46" patternUnits="userSpaceOnUse">
+   <rect width="400" height="46" fill="#2a190d"/><rect y="0" width="400" height="40" fill="#35200f" rx="14"/>
+   <rect y="3" width="400" height="6" fill="#42280f" opacity=".6" rx="3"/>
+   <path d="M0 24 H400" stroke="#241408" stroke-width="1" opacity=".5"/>
+  </pattern>
+  <radialGradient id="warmL" cx=".5" cy="1" r=".95"><stop offset="0" stop-color="#ffa447" stop-opacity=".5"/><stop offset=".55" stop-color="#ff8a2a" stop-opacity=".12"/><stop offset="1" stop-color="#ff8a2a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edgeL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9a3c" stop-opacity=".42"/><stop offset=".14" stop-color="#ff9a3c" stop-opacity="0"/></linearGradient>
+  <linearGradient id="edgeR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#ff9a3c" stop-opacity=".42"/><stop offset=".14" stop-color="#ff9a3c" stop-opacity="0"/></linearGradient>
+  <radialGradient id="frost"><stop offset="0" stop-color="#eaf3ff" stop-opacity=".62"/><stop offset=".5" stop-color="#cfe1ff" stop-opacity=".2"/><stop offset="1" stop-color="#cfe1ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".7" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="candleglow"><stop offset="0" stop-color="#ffd37a" stop-opacity=".95"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
+  <clipPath id="glassclip"><rect x="30" y="30" width="340" height="410"/></clipPath>
+ </defs>
+ <!-- log wall with window cut out -->
+ <path fill-rule="evenodd" fill="url(#logs)" d="M0 0H400V520H0Z M30 30H370V440H30Z"/>
+ <!-- glass effects (clipped to glass) -->
+ <g clip-path="url(#glassclip)">
+  <rect x="30" y="30" width="340" height="410" fill="url(#sheen)"/>
+  <g class="glow">
+   <rect x="30" y="200" width="340" height="240" fill="url(#warmL)"/>
+   <rect x="30" y="30" width="60" height="410" fill="url(#edgeL)"/>
+   <rect x="310" y="30" width="60" height="410" fill="url(#edgeR)"/>
+  </g>
+  <circle cx="34" cy="34" r="62" fill="url(#frost)"/><circle cx="366" cy="34" r="46" fill="url(#frost)" opacity=".8"/>
+  <circle cx="34" cy="438" r="52" fill="url(#frost)" opacity=".9"/><circle cx="366" cy="438" r="66" fill="url(#frost)"/>
+  <g stroke="#eef5ff" stroke-width=".8" fill="none" opacity=".5" stroke-linecap="round">
+   <path d="M36 60 q14 6 20 22 M36 80 q10 2 18 14 M48 36 q8 10 6 24 M366 70 q-14 4 -20 20 M360 40 q-4 12 -14 18"/>
+   <path d="M364 420 q-16 -4 -26 -18 M352 436 q-6 -12 -2 -24 M36 420 q12 -2 20 -14"/>
+  </g>
+ </g>
+ <!-- inner frame bevel -->
+ <rect x="26" y="26" width="348" height="418" fill="none" stroke="url(#wood)" stroke-width="10"/>
+ <rect x="30.5" y="30.5" width="339" height="409" fill="none" stroke="#a8713b" stroke-width="1" opacity=".7"/>
+ <rect x="30" y="30" width="340" height="410" fill="none" stroke="#000" stroke-opacity=".5" stroke-width="3" />
+ <!-- mullions -->
+ <rect x="196" y="30" width="8" height="410" fill="url(#woodh)"/>
+ <rect x="30" y="232" width="340" height="8" fill="url(#wood)"/>
+ <rect x="196" y="30" width="8" height="410" fill="#000" opacity=".12"/>
+ <!-- sill -->
+ <path d="M14 440 H386 V462 Q386 468 380 468 H20 Q14 468 14 462 Z" fill="url(#wood)"/>
+ <rect x="14" y="440" width="372" height="3" fill="#b17a43" opacity=".8"/>
+ <!-- warm light from candle onto frame -->
+ <g class="glow"><circle cx="200" cy="452" r="90" fill="url(#candleglow)" opacity=".55"/></g>
+ <!-- pine sprig + berries -->
+ <g transform="translate(262,466)">
+  <path d="M0 0 Q20 -14 52 -8 M8 -3 Q16 -16 30 -18 M22 -7 Q28 -20 44 -20 M34 -8 Q40 -4 50 0" stroke="#1e4a2c" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <g fill="#c8372d"><circle cx="20" cy="-10" r="2.6"/><circle cx="26" cy="-7" r="2.6"/><circle cx="34" cy="-13" r="2.6"/></g>
+ </g>
+ <g transform="translate(70,466) scale(-1,1)">
+  <path d="M0 0 Q20 -14 44 -8 M8 -3 Q16 -16 28 -18 M22 -7 Q28 -20 40 -20" stroke="#1e4a2c" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <g fill="#c8372d"><circle cx="18" cy="-10" r="2.6"/><circle cx="25" cy="-8" r="2.6"/></g>
+ </g>
+ <!-- candle -->
+ <rect x="192" y="470" width="16" height="0" />
+ <rect x="193" y="446" width="14" height="20" rx="2" fill="#f4ead2"/>
+ <rect x="193" y="446" width="5" height="20" fill="#fff" opacity=".35"/>
+ <ellipse cx="200" cy="466.5" rx="10" ry="2" fill="#2d1a0b" opacity=".6"/>
+ <g class="flame"><path d="M200 432 Q206 441 200 447 Q194 441 200 432Z" fill="#ffb347"/><path d="M200 438 Q203 443 200 446.5 Q197 443 200 438Z" fill="#fff4c9"/></g>
+ <!-- vignette on wall below sill -->
+ <rect y="468" width="400" height="52" fill="#000" opacity=".18"/>
+</svg>
+</section>
+
+<header class="title">
+ <p class="kicker">The Williams Family · 2026</p>
+ <h1>Merry Christmas</h1>
+ <p class="sub">from our cozy cabin window to yours</p>
+</header>
+<p class="greet">Pour something warm, find a quiet minute, and come catch up with us. Here's our year, from the Williams house to yours.</p>
+<span class="divider" aria-hidden="true">✦ ✦ ✦</span>
+
+<article class="letter" id="letter">
+ <h2>Our 2026 Family Update</h2>
+ <p>Dear family and friends,</p>
+ <p>We're writing this with the tree up, the music on, and a house that is never quiet. It was a full year, and we wanted to share a little of it with you.</p>
+ <p>The boys are growing up fast. Asher turns four on December 6, and spent the year in basketball, soccer, T-ball, martial arts, gymnastics and swim lessons. Sebastian turned two in October and is right behind him in the water and everywhere else. Theo, our old man, turned ten in March and still runs the house.</p>
+ <p>We got out and about. In June we drove to Hilton Head, where we were married, for days at Coligny Beach, a pirate cruise and the butterflies at the Coastal Discovery Museum. In August we celebrated eleven years of marriage with a dinner date. Closer to home there was a backyard Easter hunt, Disney On Ice, Monster Jam, Boo at the Zoo and the Jack Lantern Trail.</p>
+ <p>The RV got a real workout this fall. We camped our way to Nashville in September (the zoo was a hit), then in November took a Harvest Hosts loop from farm stays in Ohio and western New York to Niagara Falls and Hersheypark, and spent Thanksgiving week parked at an orchard near Owensboro.</p>
+ <p>Bruce has been busy in the garage and the classroom. He enrolled at Knight School of Welding and keeps building his Mini Cooper S race car, roll cage and all. The two of them also took the Honda S2000 out this year: high-performance driving days at NCM Motorsports Park in Bowling Green in March and August, and a weekend at Road Atlanta in July. Dominique was right there on track with him, not just cheering from the paddock.</p>
+ <p>Dominique is stationed at Fort Knox, where she works in the Inspector General's office and travels the country inspecting collegiate ROTC programs. In between those trips she still keeps the family calendar, and therefore all of us, running smoothly.</p>
+ <p>We're already looking forward to a week-long Royal Caribbean cruise on Star of the Seas next fall. First, though, there's plenty of Christmas left: the North Pole Express, a night of Christmas lights, and Santa at the Elf drive-in.</p>
+ <p>However you spend the season, we hope it is warm, cozy and full of the people you love. We'd love to hear how your year went too.</p>
+ <p class="sig">Merry Christmas and a happy New Year,<br><strong>Bruce, Dominique, Sebastian, Asher &amp; Theo</strong></p>
+</article>
+
+<section class="gallery" id="gallery">
+ <h2>Moments from 2026</h2>
+ <p class="cap">A few of our favorites from the year</p>
+ <div class="grid" id="grid"></div>
+</section>
+
+<footer>
+ <p class="big">With love</p>
+ <p>The Williams Family · Fisherville, Kentucky</p>
+ <p style="opacity:.6;font-size:.8rem">Made with ❄️ for family &amp; friends</p>
+</footer>
+</main>
+
+<script>
+/* ===== EDIT ME: gallery photos =====
+   Drop image files into /photos and list them here. Any slot whose file is
+   missing shows a clearly marked placeholder. */
+var PHOTOS=[
+ {src:'photos/web/photo-1.jpg',cap:'A family boat ride at Niagara Falls',lone:true},
+ {src:'photos/web/photo-2.jpg',cap:'Ponchos and mist at the falls',wide:true},
+ {src:'photos/web/photo-3.jpg',cap:'Two little dragons on Halloween'},
+ {src:'photos/web/photo-4.jpg',cap:'A May afternoon at the trampoline park'},
+ {src:'photos/web/photo-5.jpg',cap:'A cozy morning on the couch',wide:true},
+ {src:'photos/web/photo-6.jpg',cap:'Nerf arcade fun in September'},
+ {src:'photos/web/photo-7.jpg',cap:'A snow day in January'},
+ {src:'photos/web/photo-8.jpg',cap:'Theo, still running the house',wide:true}
+];
+(function(){
+ var grid=document.getElementById('grid');
+ PHOTOS.forEach(function(p,i){
+  var cls='shot empty'+(p.wide?' wide':'')+(p.lone?' lone':'');
+  var f=document.createElement('figure');f.className=cls;
+  f.innerHTML='<div class="ph"><span>PHOTO '+(i+1)+'<br>placeholder<br>'+p.src+'</span></div><figcaption>'+p.cap+'</figcaption>';
+  grid.appendChild(f);
+  var im=new Image();im.alt=p.cap;im.loading='lazy';
+  im.onload=function(){f.className='shot'+(p.wide?' wide':'')+(p.lone?' lone':'');f.querySelector('.ph').innerHTML='';f.querySelector('.ph').appendChild(im);};
+  im.src=p.src;
+ });
+})();
+
+/* ===== stars (seeded, deterministic) ===== */
+(function(){
+ var g=document.getElementById('stars'),s=7,NS='http://www.w3.org/2000/svg';
+ function r(){s=(s*16807)%2147483647;return s/2147483647;}
+ for(var i=0;i<70;i++){
+  var c=document.createElementNS(NS,'circle');
+  c.setAttribute('cx',(30+r()*340).toFixed(1));c.setAttribute('cy',(30+r()*250).toFixed(1));
+  c.setAttribute('r',(0.5+r()*1.1).toFixed(2));c.setAttribute('fill','#f4f7ff');
+  c.setAttribute('opacity',(0.35+r()*0.6).toFixed(2));
+  if(i%4===0){c.setAttribute('class','twinkle');c.style.animationDelay=(-r()*4).toFixed(2)+'s';c.style.animationDuration=(3+r()*3).toFixed(1)+'s';}
+  g.appendChild(c);
+ }
+})();
+
+/* ===== falling snow (canvas) ===== */
+(function(){
+ var cv=document.getElementById('snow'),ctx=cv.getContext('2d');
+ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var W,H,dpr,flakes=[],run=false,last=0,vis=true;
+ function size(){
+  dpr=Math.min(window.devicePixelRatio||1,2);
+  var b=cv.getBoundingClientRect();W=b.width;H=b.height;
+  cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  var n=Math.max(28,Math.min(70,Math.round(W*H/3800)));
+  flakes=[];
+  for(var i=0;i<n;i++){var z=Math.random();flakes.push({x:Math.random()*W,y:Math.random()*H,z:z,r:0.6+z*1.7,v:3.5+z*8,ph:Math.random()*6.28,sw:10+z*18});}
+ }
+ function draw(t){
+  ctx.clearRect(0,0,W,H);
+  for(var i=0;i<flakes.length;i++){
+   var f=flakes[i];
+   var x=f.x+Math.sin(t*0.00022+f.ph)*f.sw;
+   ctx.globalAlpha=0.35+f.z*0.6;
+   ctx.beginPath();ctx.arc(x,f.y,f.r,0,6.283);ctx.fillStyle='#fff';ctx.fill();
+  }
+ }
+ function step(ts){
+  if(!run)return;
+  var dt=Math.min((ts-last)/1000,0.05);last=ts;
+  for(var i=0;i<flakes.length;i++){var f=flakes[i];f.y+=f.v*dt;f.x+=0.9*dt*(0.2+f.z);if(f.y>H+5){f.y=-5;f.x=Math.random()*W;}if(f.x>W+10)f.x=-10;}
+  draw(ts);requestAnimationFrame(step);
+ }
+ function start(){if(run||reduce||!vis||document.hidden)return;run=true;last=performance.now();requestAnimationFrame(step);}
+ function stop(){run=false;}
+ size();draw(0);
+ addEventListener('resize',function(){size();draw(0);});
+ document.addEventListener('visibilitychange',function(){document.hidden?stop():start();});
+ if('IntersectionObserver' in window){new IntersectionObserver(function(e){vis=e[0].isIntersecting;vis?start():stop();}).observe(document.getElementById('hero'));}
+ start();
+ /* #preview parks the team mid-sky for stills. #record plays a gentle mid-crossing for a short clip. */
+ var hash=location.hash||'';
+ var team=document.getElementById('santa');
+ if(hash==='#preview'){team.style.animation='none';team.style.transform='translate(28px,94px)';team.style.animationPlayState='paused';}
+ if(hash==='#record'){
+  team.style.animation='none';
+  var t0=performance.now();
+  (function rec(now){
+    var t=(now-t0)/1000;
+    var p=Math.min(1,t/10);
+    var x=8+p*48, y=102-p*14;
+    team.style.transform='translate('+x+'px,'+y+'px)';
+    if(p<1)requestAnimationFrame(rec);
+  })(t0);
+ }
+})();
+</script>
+</body>
+</html>
