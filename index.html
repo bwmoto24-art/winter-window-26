@@ -87,15 +87,78 @@ footer{text-align:center;padding:42px 20px calc(48px + env(safe-area-inset-botto
 footer .big{font-family:"Snell Roundhand","Brush Script MT","Segoe Script",cursive;font-size:1.9rem;color:var(--gold);margin:0 0 4px}
 footer p{margin:.2em 0;font-size:.95rem}
 
+
+/* ---------- open-the-window overlay + mute ---------- */
+html.skip-shade .shade{display:none!important}
+html:not(.skip-shade) body.is-waiting{overflow:hidden;height:100%}
+html:not(.skip-shade) body.is-waiting .twinkle,html:not(.skip-shade) body.is-waiting .halo,html:not(.skip-shade) body.is-waiting .glow,html:not(.skip-shade) body.is-waiting .flame,html:not(.skip-shade) body.is-waiting .smoke circle,html:not(.skip-shade) body.is-waiting #santa,html:not(.skip-shade) body.is-waiting #santa .bob,html:not(.skip-shade) body.is-waiting .nose{animation-play-state:paused!important}
+html:not(.skip-shade) body.is-waiting #santa{transform:translate(-300px,126px)}
+.shade{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 28%,#1a2744 0%,#0b1226 62%,#070c18 100%);padding:max(20px,env(safe-area-inset-top)) 22px max(24px,env(safe-area-inset-bottom));transition:opacity 1s ease,visibility 1s ease}
+.shade.is-open{opacity:0;visibility:hidden;pointer-events:none}
+.shade .constellation{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.shade .constellation i{position:absolute;width:2px;height:2px;border-radius:50%;background:#f4f7ff}
+.open-window{position:relative;appearance:none;-webkit-appearance:none;border:0;background:transparent;color:inherit;width:min(86vw,360px);aspect-ratio:4/5.1;cursor:pointer;padding:0;font:inherit;filter:drop-shadow(0 18px 40px rgba(0,0,0,.55));transition:transform 1s ease,opacity .8s ease}
+.open-window:focus-visible{outline:2px solid var(--gold);outline-offset:6px}
+.shade.is-open .open-window{transform:scale(1.04);opacity:0}
+.open-frame{position:absolute;inset:0;border-radius:4px;background:linear-gradient(#3a2314,#6a3e22 18%,#8a542c 50%,#4a2a16);box-shadow:inset 0 0 0 10px #5a341c,inset 0 0 0 11px rgba(255,210,150,.25)}
+.open-glass{position:absolute;inset:14px 14px 28px;border-radius:2px;background:radial-gradient(circle at 12% 8%,rgba(255,255,255,.48),transparent 36%),radial-gradient(circle at 90% 10%,rgba(255,255,255,.28),transparent 30%),radial-gradient(circle at 8% 92%,rgba(255,255,255,.2),transparent 28%),linear-gradient(180deg,rgba(200,220,255,.18),rgba(255,200,120,.08) 70%,rgba(255,180,80,.16));box-shadow:inset 0 0 0 1px rgba(255,255,255,.2),inset 0 0 40px rgba(180,210,255,.14);overflow:hidden}
+.open-mullion-v,.open-mullion-h{position:absolute;background:linear-gradient(#3a2314,#8a542c,#3a2314);pointer-events:none;z-index:2}
+.open-mullion-v{top:14px;bottom:28px;left:50%;width:8px;transform:translateX(-50%)}
+.open-mullion-h{left:14px;right:14px;top:48%;height:8px}
+.open-sill{position:absolute;left:4px;right:4px;bottom:8px;height:22px;background:linear-gradient(#8a542c,#5a341c);border-radius:0 0 3px 3px}
+.open-glow{position:absolute;left:50%;bottom:18px;width:150px;height:90px;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 80%,rgba(255,200,100,.55),transparent 70%);pointer-events:none;z-index:1}
+.open-copy{position:absolute;inset:14px 14px 28px;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:3;text-align:center;padding:18px 16px;text-shadow:0 1px 8px rgba(11,18,38,.5)}
+.open-copy .kicker{letter-spacing:.22em;text-transform:uppercase;font-size:.62rem;color:var(--gold);margin:0 0 10px}
+.open-copy .cta{font-family:"Snell Roundhand","Brush Script MT","Segoe Script","Apple Chancery",cursive;font-weight:400;font-size:clamp(2rem,9vw,2.7rem);line-height:1.05;margin:0;color:#fff}
+.open-copy .hint{margin:12px 0 0;font-style:italic;color:#e6dcc8;font-size:.95rem}
+.open-copy .tap{margin:16px 0 0;letter-spacing:.18em;text-transform:uppercase;font-size:.62rem;color:var(--gold);opacity:.9}
+.mute{position:fixed;z-index:40;top:calc(10px + env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));width:44px;height:44px;border-radius:50%;border:1px solid rgba(242,196,109,.35);background:rgba(11,18,38,.55);color:var(--cream);cursor:pointer;display:none;align-items:center;justify-content:center;padding:0;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.mute.is-visible{display:flex}
+.mute svg{width:20px;height:20px;fill:currentColor}
+.mute .ic-off{display:none}
+.mute.is-muted .ic-on{display:none}
+.mute.is-muted .ic-off{display:block}
+.mute:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
 /* ---------- reduced motion: calm, still scene ---------- */
 @media (prefers-reduced-motion:reduce){
  .twinkle,.halo,.glow,.flame,.smoke circle,#santa,#santa .bob,.nose{animation:none!important}
  .smoke{display:none}
  #santa{transform:translate(36px,96px)}
+ .shade{transition:opacity .2s ease,visibility .2s ease}
+ .shade.is-open .open-window{transform:none;transition:opacity .2s ease}
 }
 </style>
+<script>
+(function(){var h=location.hash||'';if(h==='#preview'||h==='#record'||h==='#opened'){document.documentElement.classList.add('skip-shade');window.cardOpened=true;}})();
+</script>
 </head>
-<body>
+<body class="is-waiting">
+<div id="shade" class="shade" role="dialog" aria-modal="true" aria-labelledby="openCta">
+  <div class="constellation" aria-hidden="true" id="shadeStars"></div>
+  <button type="button" class="open-window" id="openBtn">
+    <span class="open-frame" aria-hidden="true"></span>
+    <span class="open-glass" aria-hidden="true"></span>
+    <span class="open-mullion-v" aria-hidden="true"></span>
+    <span class="open-mullion-h" aria-hidden="true"></span>
+    <span class="open-sill" aria-hidden="true"></span>
+    <span class="open-glow" aria-hidden="true"></span>
+    <span class="open-copy">
+      <span class="kicker">The Williams Family · 2026</span>
+      <span class="cta" id="openCta">Open the window</span>
+      <span class="hint">a snowy night is waiting</span>
+      <span class="tap">Tap to come in</span>
+    </span>
+  </button>
+</div>
+<audio id="jingle" preload="auto" playsinline>
+ <source src="jingle.m4a" type="audio/mp4">
+ <source src="jingle.mp3" type="audio/mpeg">
+</audio>
+<button type="button" class="mute" id="muteBtn" aria-label="Mute Christmas music" aria-pressed="false">
+ <svg class="ic-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 5V4L8 9H4zm11.5 3a3.5 3.5 0 0 0-1.8-3v6a3.5 3.5 0 0 0 1.8-3z"/><path d="M14.1 5.05v2.02A6.96 6.96 0 0 1 19.5 12a6.96 6.96 0 0 1-5.4 4.93v2.02A8.96 8.96 0 0 0 21.5 12a8.96 8.96 0 0 0-7.4-6.95z"/></svg>
+ <svg class="ic-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 5V4L8 9H4z"/><path d="M16.2 9.2l5.6 5.6M21.8 9.2l-5.6 5.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+</button>
 <main class="wrap">
 
 <section class="hero" id="hero" aria-label="Animated winter night view through a cabin window with Santa's sleigh crossing the moonlit sky">
@@ -357,6 +420,80 @@ var PHOTOS=[
  }
 })();
 
+/* ===== open the window + jingle (public-domain music-box, plays once) ===== */
+(function(){
+ var hash=location.hash||'';
+ var skip=hash==='#preview'||hash==='#record'||hash==='#opened';
+ var audio=document.getElementById('jingle');
+ var shade=document.getElementById('shade');
+ var openBtn=document.getElementById('openBtn');
+ var muteBtn=document.getElementById('muteBtn');
+ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ audio.volume=0.35;
+ /* Decorative stars on the closed-window overlay */
+ var sky=document.getElementById('shadeStars');
+ if(sky&&!sky.childElementCount){
+  for(var i=0;i<36;i++){
+   var s=document.createElement('i');
+   s.style.left=(Math.random()*100).toFixed(2)+'%';
+   s.style.top=(Math.random()*100).toFixed(2)+'%';
+   s.style.opacity=(0.25+Math.random()*0.6).toFixed(2);
+   s.style.transform='scale('+(0.6+Math.random()*1.4).toFixed(2)+')';
+   sky.appendChild(s);
+  }
+ }
+ function openCard(play){
+  if(window.cardOpened)return;
+  window.cardOpened=true;
+  /* Start audio inside the user-gesture handler (required on iOS). */
+  if(play){
+   var p=audio.play();
+   if(p&&p.catch)p.catch(function(){});
+  }
+  var team=document.getElementById('santa');
+  if(team&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
+   team.style.animationDelay='-16s'; /* already crossing, just left of the moon */
+  }
+  document.body.classList.remove('is-waiting');
+  shade.classList.add('is-open');
+  shade.setAttribute('aria-hidden','true');
+  openBtn.setAttribute('tabindex','-1');
+  muteBtn.classList.add('is-visible');
+  if(window.startSnow)window.startSnow();
+  var h1=document.querySelector('.title h1');
+  if(h1){h1.setAttribute('tabindex','-1');try{h1.focus();}catch(e){}}
+  setTimeout(function(){if(shade)shade.style.display='none';},reduce?220:1100);
+ }
+ if(skip){
+  window.cardOpened=true;
+  document.body.classList.remove('is-waiting');
+  if(shade){shade.classList.add('is-open');shade.setAttribute('aria-hidden','true');shade.style.display='none';}
+  if(hash==='#opened')muteBtn.classList.add('is-visible');
+ }else{
+  window.cardOpened=false;
+  openBtn.addEventListener('click',function(){openCard(true);});
+ }
+ var muted=false;
+ function syncMute(){
+  muteBtn.setAttribute('aria-label',muted?'Unmute Christmas music':'Mute Christmas music');
+  muteBtn.setAttribute('aria-pressed',muted?'true':'false');
+  muteBtn.classList.toggle('is-muted',muted);
+ }
+ muteBtn.addEventListener('click',function(){
+  muted=!muted;
+  if(muted){audio.pause();}
+  else{
+   if(audio.ended){try{audio.currentTime=0;}catch(e){}}
+   var p=audio.play();
+   if(p&&p.catch)p.catch(function(){});
+  }
+  syncMute();
+ });
+ document.addEventListener('visibilitychange',function(){
+  if(document.hidden&&!audio.paused){audio.pause(); /* leave muted flag alone; do not auto-resume */}
+ });
+})();
+
 /* ===== falling snow (canvas) ===== */
 (function(){
  var cv=document.getElementById('snow'),ctx=cv.getContext('2d');
@@ -386,7 +523,8 @@ var PHOTOS=[
   for(var i=0;i<flakes.length;i++){var f=flakes[i];f.y+=f.v*dt;f.x+=0.9*dt*(0.2+f.z);if(f.y>H+5){f.y=-5;f.x=Math.random()*W;}if(f.x>W+10)f.x=-10;}
   draw(ts);requestAnimationFrame(step);
  }
- function start(){if(run||reduce||!vis||document.hidden)return;run=true;last=performance.now();requestAnimationFrame(step);}
+ function start(){if(run||reduce||!vis||document.hidden||!window.cardOpened)return;run=true;last=performance.now();requestAnimationFrame(step);}
+ window.startSnow=start;
  function stop(){run=false;}
  size();draw(0);
  addEventListener('resize',function(){size();draw(0);});
@@ -396,7 +534,7 @@ var PHOTOS=[
  /* #preview parks the team mid-sky for stills. #record plays a gentle mid-crossing for a short clip. */
  var hash=location.hash||'';
  var team=document.getElementById('santa');
- if(hash==='#preview'){team.style.animation='none';team.style.transform='translate(28px,94px)';team.style.animationPlayState='paused';}
+ if(hash==='#preview'||hash==='#opened'){team.style.animation='none';team.style.transform='translate(28px,94px)';team.style.animationPlayState='paused';}
  if(hash==='#record'){
   team.style.animation='none';
   var t0=performance.now();
